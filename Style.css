@@ -1,0 +1,52 @@
+body
+{
+    background-color: blue;
+}
+.header
+{
+    font-size: 80px;
+    color: yellow;
+    text-shadow: 2px 2px orange;
+    text-align: center;
+}
+.powerful
+{
+    color: lightskyblue;
+    text-align: center;
+    font-style: italic;
+    font-size: 30px;
+}
+.super
+{
+    text-transform: uppercase;
+    color: red;
+    text-decoration: underline;
+    text-align: center;
+    font-size: 30px;
+}
+.powers
+{
+    font-weight: bold;
+    color: aquamarine;
+    text-align: center;
+    font-size: 20px;
+}
+.weak
+{
+    color: grey;
+    text-decoration: line-through;
+    text-align: center;
+    font-size: 20px;
+}
+.rotate
+{
+    color: yellow;
+    rotate: 15deg;
+    text-align: center;
+    font-size: 40px;
+}
+.footer
+{
+    text-align: center;
+    font-size: 50px;
+}
